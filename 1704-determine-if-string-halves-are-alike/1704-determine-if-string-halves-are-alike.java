@@ -1,32 +1,30 @@
 class Solution {
     public boolean halvesAreAlike(String s) {
-        String str = s.toLowerCase();
+        int n = s.length();
         
-        int i = 0, j = str.length()/2, cnt1 = 0, cnt2 = 0;
-        while(i<str.length()/2 && j<str.length()){
-            char ch1 = str.charAt(i);
-            char ch2 = str.charAt(j);
+        int i = 0, diff = 0;
+        while(i<s.length()/2){
+            char ch1 = s.charAt(i);
+            char ch2 = s.charAt(i+ n/2);
             if(isVowel(ch1)){
-                cnt1++;
+                diff++;
             }
             if(isVowel(ch2)){
-                cnt2++;
+                diff--;
             }
             i++;
-            j++;
         }
-        if(cnt1 == cnt2){
+        if(diff == 0){
             return true;
         }
         return false;
     }
     public boolean isVowel(char c ){
-        char [] vowels = {'a','e','i','o','u'};
-        for(int i = 0; i < vowels.length; i++){
-            if(vowels[i] == c){
+        switch(c){
+            case 'a': case 'e': case 'i': case 'o': case 'u': case 'A': case 'E': case 'I': case 'O': case 'U': 
                 return true;
-            }
+            default: 
+                return false;
         }
-        return false;
     }
 }
