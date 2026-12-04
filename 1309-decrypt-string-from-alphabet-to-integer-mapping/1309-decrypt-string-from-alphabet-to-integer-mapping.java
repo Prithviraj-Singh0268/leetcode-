@@ -1,5 +1,5 @@
 class Solution {
-    public static String freqAlphabets(String s) {
+    public String freqAlphabets(String s) {
         boolean val = s.charAt(s.length()-1) == '#';
         StringBuilder sb = new StringBuilder("");
         String [] parts = s.split("#");
@@ -24,17 +24,16 @@ class Solution {
         }
         return sb.toString();
     }
-    public static String mapAtoI(String str){
+    public String mapAtoI(String str){
         StringBuilder sb = new StringBuilder("");
         char [] ch = {'a','b','c','d','e','f','g','h','i'};
         for(int i = 0; i < str.length(); i++){
             int val = str.charAt(i) - '0';
-            //System.out.println("val = " + val);
             sb.append(ch[val-1]);
         }
         return sb.toString();
     }
-    public static String mapJtoZ(String str){
+    public String mapJtoZ(String str){
         StringBuilder sb = new StringBuilder("");
         char [] ch = {'j','k','l','m','n','o','p','q','r','s','t','u','v','w','x','y','z'};
         int val = Integer.parseInt(str);
