@@ -25,6 +25,7 @@ The table below is generated automatically — see How the auto-update works.
 | 9 | Palindrome Number | 🟢 Easy | [Solution](./0009-palindrome-number) |
 | 69 | Sqrt(x) | 🟢 Easy | [Solution](./0069-sqrtx) |
 | 709 | To Lower Case | 🟢 Easy | [Solution](./0709-to-lower-case) |
+| 1309 | Decrypt String from Alphabet to Integer Mapping | 🟢 Easy | [Solution](./1309-decrypt-string-from-alphabet-to-integer-mapping) |
 | 1662 | Check If Two String Arrays are Equivalent | 🟢 Easy | [Solution](./1662-check-if-two-string-arrays-are-equivalent) |
 | 1704 | Determine if String Halves Are Alike | 🟢 Easy | [Solution](./1704-determine-if-string-halves-are-alike) |
 | 1859 | Sorting the Sentence | 🟢 Easy | [Solution](./1859-sorting-the-sentence) |
