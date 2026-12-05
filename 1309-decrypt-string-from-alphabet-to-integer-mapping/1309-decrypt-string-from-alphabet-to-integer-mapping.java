@@ -1,44 +1,19 @@
 class Solution {
     public String freqAlphabets(String s) {
-        boolean val = s.charAt(s.length()-1) == '#';
+        Map<String, String> h = Map.ofEntries(Map.entry("1", "a"),Map.entry("2", "b"),Map.entry("3", "c"),Map.entry("4", "d"),Map.entry("5", "e"), Map.entry("6", "f"),Map.entry("7", "g"), Map.entry("8", "h"), Map.entry("9", "i"),Map.entry("10#", "j"), Map.entry("11#", "k"), Map.entry("12#", "l"),Map.entry("13#", "m"), Map.entry("14#", "n"), Map.entry("15#", "o"),Map.entry("16#", "p"), Map.entry("17#", "q"), Map.entry("18#", "r"),Map.entry("19#", "s"), Map.entry("20#", "t"), Map.entry("21#", "u"),Map.entry("22#", "v"), Map.entry("23#", "w"), Map.entry("24#", "x"),Map.entry("25#", "y"), Map.entry("26#", "z"));
         StringBuilder sb = new StringBuilder("");
-        String [] parts = s.split("#");
-        int plen = parts.length;
-        for(int i = 0; i < parts.length-1; i++){
-            if(parts[i].length() == 2){
-                String snippet = mapJtoZ(parts[i]);
-                sb.append(snippet);
+        int i = s.length(); 
+        while(i>0){
+            if(s.charAt(i-1) == '#'){
+                String str = s.substring(i-3,i);
+                sb.insert(0,h.get(str));
+                i = i-3;
             }else{
-                String snippet1 = mapAtoI(parts[i].substring(0,parts[i].length()-2));
-                String snippet2 = snippet1 + mapJtoZ(parts[i].substring(parts[i].length()-2,parts[i].length()));
-                sb.append(snippet2);
+                String str = s.substring(i-1,i);
+                sb.insert(0,h.get(str));
+                i--;
             }
         }
-        if(val){
-            String snippet1 = mapAtoI(parts[plen-1].substring(0,parts[plen-1].length()-2));
-            String snippet2 = snippet1 + mapJtoZ(parts[plen-1].substring(parts[plen-1].length()-2,parts[plen-1].length()));
-            sb.append(snippet2);
-        }else{
-            String snippet = mapAtoI(parts[plen-1]);
-            sb.append(snippet);
-        }
         return sb.toString();
     }
-    public String mapAtoI(String str){
-        StringBuilder sb = new StringBuilder("");
-        char [] ch = {'a','b','c','d','e','f','g','h','i'};
-        for(int i = 0; i < str.length(); i++){
-            int val = str.charAt(i) - '0';
-            sb.append(ch[val-1]);
-        }
-        return sb.toString();
-    }
-    public String mapJtoZ(String str){
-        StringBuilder sb = new StringBuilder("");
-        char [] ch = {'j','k','l','m','n','o','p','q','r','s','t','u','v','w','x','y','z'};
-        int val = Integer.parseInt(str);
-        sb.append(ch[val-10]);
-        return sb.toString();
-    }
-
 }
