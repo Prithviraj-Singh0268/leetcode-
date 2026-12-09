@@ -24,6 +24,7 @@ The table below is generated automatically — see How the auto-update works.
 |---|---------|------------|----------|
 | 9 | Palindrome Number | 🟢 Easy | [Solution](./0009-palindrome-number) |
 | 69 | Sqrt(x) | 🟢 Easy | [Solution](./0069-sqrtx) |
+| 278 | First Bad Version | 🟢 Easy | [Solution](./0278-first-bad-version) |
 | 374 | Guess Number Higher or Lower | 🟢 Easy | [Solution](./0374-guess-number-higher-or-lower) |
 | 709 | To Lower Case | 🟢 Easy | [Solution](./0709-to-lower-case) |
 | 1309 | Decrypt String from Alphabet to Integer Mapping | 🟢 Easy | [Solution](./1309-decrypt-string-from-alphabet-to-integer-mapping) |
