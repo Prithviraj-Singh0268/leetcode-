@@ -8,14 +8,13 @@ public class Solution extends VersionControl {
         int high = n;
         while (low <= high) {
             int mid = low + (high - low) / 2;
-            boolean bool1 = isBadVersion(mid);
-            if (bool1) {
+            if (isBadVersion(mid)) {
                 high = mid - 1;
             } else {
                 low = mid + 1;
             }
         }
-        
+
         return low;
     }
 }
