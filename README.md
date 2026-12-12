@@ -22,6 +22,7 @@ The table below is generated automatically — see How the auto-update works.
 <!-- PROBLEMS-TABLE:START -->
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1 | Two Sum | 🟢 Easy | [Solution](./0001-two-sum) |
 | 9 | Palindrome Number | 🟢 Easy | [Solution](./0009-palindrome-number) |
 | 69 | Sqrt(x) | 🟢 Easy | [Solution](./0069-sqrtx) |
 | 278 | First Bad Version | 🟢 Easy | [Solution](./0278-first-bad-version) |
